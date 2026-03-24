@@ -10,7 +10,7 @@
 |------|-------|--------|---------|-----------|-------|
 | Task-001 | Project Scaffolding | Done | 2026-03-24 | 2026-03-24 | All verification layers passed |
 | Task-002 | Navigation + Screen Shells | Done | 2026-03-24 | 2026-03-24 | 8 tests passing, all nav flows verified |
-| Task-003 | Vocabulary System | Not Started | — | — | Blocked by Task-001 |
+| Task-003 | Vocabulary System | Done | 2026-03-24 | 2026-03-24 | 70 words, 12 tests passing |
 | Task-004 | Game State Machine | Not Started | — | — | Blocked by Task-002 |
 | Task-005 | MMKV Persistence | Not Started | — | — | Blocked by Task-001 |
 | Task-006 | Mic Permission Handling | Not Started | — | — | Blocked by Task-002 |
