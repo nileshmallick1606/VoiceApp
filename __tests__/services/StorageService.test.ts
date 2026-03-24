@@ -1,15 +1,15 @@
 // Use global to share mock state between jest.mock factory and test scope
-(global as any).__mockMMKVStorage = new Map<string, string>();
+(globalThis as any).__mockMMKVStorage = new Map<string, string>();
 
 jest.mock('react-native-mmkv', () => ({
   createMMKV: () => ({
     getString: (key: string) =>
-      (global as any).__mockMMKVStorage.get(key),
+      (globalThis as any).__mockMMKVStorage.get(key),
     set: (key: string, value: string) => {
-      (global as any).__mockMMKVStorage.set(key, value);
+      (globalThis as any).__mockMMKVStorage.set(key, value);
     },
     remove: (key: string) => {
-      (global as any).__mockMMKVStorage.delete(key);
+      (globalThis as any).__mockMMKVStorage.delete(key);
       return true;
     },
   }),
@@ -21,7 +21,7 @@ describe('StorageService', () => {
   let service: StorageService;
 
   beforeEach(() => {
-    (global as any).__mockMMKVStorage.clear();
+    (globalThis as any).__mockMMKVStorage.clear();
     (StorageService as any).instance = undefined;
     service = StorageService.getInstance();
   });
@@ -57,7 +57,7 @@ describe('StorageService', () => {
     });
 
     it('returns 0 when stored value is corrupt (DC-5)', () => {
-      (global as any).__mockMMKVStorage.set('highScore', 'not-a-number');
+      (globalThis as any).__mockMMKVStorage.set('highScore', 'not-a-number');
       expect(service.getHighScore()).toBe(0);
     });
   });
@@ -77,7 +77,7 @@ describe('StorageService', () => {
     });
 
     it('returns defaults when stored JSON is corrupt (DC-5)', () => {
-      (global as any).__mockMMKVStorage.set('settings', 'invalid json{{{');
+      (globalThis as any).__mockMMKVStorage.set('settings', 'invalid json{{{');
       const settings = service.getSettings();
       expect(settings.soundEnabled).toBe(true);
       expect(settings.tutorialSeen).toBe(false);
@@ -125,7 +125,7 @@ describe('StorageService', () => {
     });
 
     it('returns empty array when stored JSON is corrupt (DC-5)', () => {
-      (global as any).__mockMMKVStorage.set('scoreHistory', 'corrupt data');
+      (globalThis as any).__mockMMKVStorage.set('scoreHistory', 'corrupt data');
       expect(service.getScoreHistory()).toEqual([]);
     });
   });
