@@ -9,7 +9,7 @@
 | Task | Title | Status | Started | Completed | Notes |
 |------|-------|--------|---------|-----------|-------|
 | Task-001 | Project Scaffolding | Done | 2026-03-24 | 2026-03-24 | All verification layers passed |
-| Task-002 | Navigation + Screen Shells | Not Started | — | — | Blocked by Task-001 |
+| Task-002 | Navigation + Screen Shells | Done | 2026-03-24 | 2026-03-24 | 8 tests passing, all nav flows verified |
 | Task-003 | Vocabulary System | Not Started | — | — | Blocked by Task-001 |
 | Task-004 | Game State Machine | Not Started | — | — | Blocked by Task-002 |
 | Task-005 | MMKV Persistence | Not Started | — | — | Blocked by Task-001 |
@@ -35,5 +35,5 @@
 ## Summary
 
 - Total tasks: 16
-- Completed: 1 / 16
-- Current blockers: None — Wave 2 unblocked (Task-002, Task-003, Task-005)
+- Completed: 2 / 16
+- Current blockers: None — Wave 1 in progress (Task-003, Task-005 next)
