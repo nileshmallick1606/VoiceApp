@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npx react-native:*)",
+      "Read(//c/tmp/**)",
+      "Bash(npx -y @react-native-community/cli init VoiceGame --skip-git-init --skip-install)",
+      "Bash(cp:*)",
+      "Bash(npm install:*)",
+      "Bash(node -e \"const p = require\\(''./package.json''\\); console.log\\(''mmkv:'', !!p.dependencies[''react-native-mmkv'']\\); console.log\\(''resolver:'', !!p.devDependencies[''babel-plugin-module-resolver'']\\);\")",
+      "Bash(mkdir -p src/screens src/components src/services src/hooks src/context src/types src/assets src/constants)",
+      "Bash(touch src/screens/.gitkeep src/components/.gitkeep src/services/.gitkeep src/hooks/.gitkeep src/context/.gitkeep src/assets/.gitkeep)",
+      "Bash(xargs grep:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx jest:*)",
+      "Bash(git -C /c/PersonalCodebase/VoiceGame/VoiceApp log --oneline --all)",
+      "Bash(find /c/PersonalCodebase/VoiceGame/VoiceApp -maxdepth 2 -name *.md -o -name *.yml -o -name *.yaml)"
+    ]
+  }
+}

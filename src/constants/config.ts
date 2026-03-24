@@ -1,0 +1,15 @@
+export const CONFIDENCE_THRESHOLD = 0.7;
+
+export const SILENCE_TIMEOUT_MS = 4000;
+
+export const MIN_AUDIO_LEVEL = 0.05;
+
+export const AUDIO_SAMPLE_RATE = 16000;
+
+export const AUDIO_CLIP_DURATION_MS = 1000;
+
+export const AUDIO_CLIP_SAMPLES = AUDIO_SAMPLE_RATE * (AUDIO_CLIP_DURATION_MS / 1000);
+
+export const WORDS_PER_ROUND = 10;
+
+export const FEEDBACK_DISPLAY_MS = 1500;
