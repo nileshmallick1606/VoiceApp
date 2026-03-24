@@ -19,9 +19,9 @@
 | Task-009 | TFLite Model Integration | Not Started | — | — | Blocked by Task-008 |
 | Task-010 | Speech Recognition Service | Not Started | — | — | Blocked by Task-007, Task-008, Task-009 |
 | Task-011 | Game Screen UI | Not Started | — | — | Blocked by Task-004, Task-010 |
-| Task-012 | Home Screen UI | Not Started | — | — | Blocked by Task-002, Task-005 |
+| Task-012 | Home Screen UI | Done | 2026-03-24 | 2026-03-24 | Live high score from MMKV |
 | Task-013 | Results Screen UI | Not Started | — | — | Blocked by Task-004, Task-005 |
-| Task-014 | Settings Screen UI | Not Started | — | — | Blocked by Task-005 |
+| Task-014 | Settings Screen UI | Done | 2026-03-24 | 2026-03-24 | Sound toggle, tutorial replay |
 | Task-015 | Tutorial Overlay | Not Started | — | — | Blocked by Task-005, Task-011 |
 | Task-016 | E2E Integration | Not Started | — | — | Blocked by Task-011, Task-012, Task-013 |
 

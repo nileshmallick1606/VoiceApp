@@ -14,7 +14,14 @@
       "Bash(npx tsc:*)",
       "Bash(npx jest:*)",
       "Bash(git -C /c/PersonalCodebase/VoiceGame/VoiceApp log --oneline --all)",
-      "Bash(find /c/PersonalCodebase/VoiceGame/VoiceApp -maxdepth 2 -name *.md -o -name *.yml -o -name *.yaml)"
+      "Bash(find /c/PersonalCodebase/VoiceGame/VoiceApp -maxdepth 2 -name *.md -o -name *.yml -o -name *.yaml)",
+      "Bash(find /c/Users/nileshm/.claude -type f -name *.json -o -name *.md -o -name settings.json)",
+      "Bash(find /c/Users/nileshm/.claude -type f \\\\\\(-name *RLZN* -o -name *skill* -o -name *.md \\\\\\))",
+      "Bash(grep -r \"RLZN\\\\|implement_RLZN\\\\|design_RLZN\" /c/Users/nileshm/.claude --include=*.json --include=*.md)",
+      "Bash(find /c/Users/nileshm/.claude/projects -type f -name *.md -o -type f -name settings.json)",
+      "Bash(find /c/PersonalCodebase/VoiceGame/VoiceApp -maxdepth 2 -type f -name CLAUDE.md -o -name *.md)",
+      "Bash(find C:/PersonalCodebase/VoiceGame/VoiceApp/node_modules/react-native-mmkv -name *.d.ts)",
+      "Bash(find C:/PersonalCodebase/VoiceGame/VoiceApp/ios -name Info.plist -not -path */Pods/*)"
     ]
   }
 }
