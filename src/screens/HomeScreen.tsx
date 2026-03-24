@@ -1,10 +1,20 @@
-import React from 'react';
+import React, {useState, useCallback} from 'react';
 import {StyleSheet, Text, TouchableOpacity, View, StatusBar} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {useNavigation} from '../navigation/NavigationContext';
+import StorageService from '../services/StorageService';
 
 function HomeScreen(): React.JSX.Element {
   const {navigate} = useNavigation();
+  const [highScore, setHighScore] = useState(() =>
+    StorageService.getInstance().getHighScore(),
+  );
+
+  const handleStartGame = useCallback(() => {
+    // Refresh high score before navigating (in case it changed)
+    setHighScore(StorageService.getInstance().getHighScore());
+    navigate('game');
+  }, [navigate]);
 
   return (
     <SafeAreaView style={styles.container}>
@@ -15,12 +25,12 @@ function HomeScreen(): React.JSX.Element {
 
         <View style={styles.scoreContainer}>
           <Text style={styles.scoreLabel}>High Score</Text>
-          <Text style={styles.scoreValue}>0</Text>
+          <Text style={styles.scoreValue}>{highScore}</Text>
         </View>
 
         <TouchableOpacity
           style={styles.primaryButton}
-          onPress={() => navigate('game')}
+          onPress={handleStartGame}
           activeOpacity={0.7}>
           <Text style={styles.primaryButtonText}>Start Game</Text>
         </TouchableOpacity>

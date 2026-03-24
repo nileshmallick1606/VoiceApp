@@ -13,7 +13,7 @@
 | Task-003 | Vocabulary System | Done | 2026-03-24 | 2026-03-24 | 70 words, 12 tests passing |
 | Task-004 | Game State Machine | Done | 2026-03-24 | 2026-03-24 | 14 tests passing, full game flow verified |
 | Task-005 | MMKV Persistence | Done | 2026-03-24 | 2026-03-24 | 16 tests passing, DC-5 corruption detection verified |
-| Task-006 | Mic Permission Handling | Not Started | — | — | Blocked by Task-002 |
+| Task-006 | Mic Permission Handling | Done | 2026-03-24 | 2026-03-24 | DC-7 compliant, manual tests required |
 | Task-007 | Native Audio Capture | Not Started | — | — | Blocked by Task-006 |
 | Task-008 | MFCC Feature Extraction | Not Started | — | — | Blocked by Task-007 |
 | Task-009 | TFLite Model Integration | Not Started | — | — | Blocked by Task-008 |
